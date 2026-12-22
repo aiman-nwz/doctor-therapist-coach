@@ -30,7 +30,7 @@ This website serves as an informational hub for audiences looking to explore hea
 - **Books (`Books.html`)**: Curated list of recommended books and audiobooks with direct links to Audible and Amazon.
 - **Podcast (`Podcast.html`)**: Directory of podcast episodes hosted on YO1 Radio, discussing topics from decision-making to navigating menopause.
 - **Events (`Events.html`)**: Information about upcoming live Q&A sessions, workshops, and studio sessions (e.g., *The 4th Chair*).
-- **Contact (`Contact.html`)**: Interactive contact and feedback form alongside newsletter subscription options.
+- **Contact (`Contact.html`)**: Contact form for user queries.
 
 ---
 
